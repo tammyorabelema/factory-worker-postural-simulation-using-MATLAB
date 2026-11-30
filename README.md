@@ -11,3 +11,6 @@ The simulation compares the posture angles with selected thresholds to estimate 
 **Method:** Simulated posture data, threshold comparisons and basic exposure analysis.
 
 **Limitations:** The project currently uses simulated data rather than measurements collected from real factory workers. The thresholds are illustrative and should not be interpreted as clinical assessments or validated measures of injury risk.
+
+**Conclusions:** The simulation showed that neck and shoulder exposure were both 83.4%, while trunk exposure was 33.6%. This indicates that the simulated worker spent more time above the selected neck and shoulder thresholds than the trunk threshold.
+These results are based on simulated data and illustrative thresholds, not actual worker measurements or validated injury-risk assessments.
